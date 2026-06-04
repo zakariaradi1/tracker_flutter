@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "887200821000",
+    "project_id": "plasma-hope-454100-t7",
+    "storage_bucket": "plasma-hope-454100-t7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887200821000:android:ad6e9991bc272c6f0486bd",
+        "android_client_info": {
+          "package_name": "com.esisa.tracker_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "887200821000-f744tndhjti4fk3kjn3dcdiqs451dcsu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_tkbGYsZvYKEoVg6V5dNtBCEC8VebzfI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "887200821000-f744tndhjti4fk3kjn3dcdiqs451dcsu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "887200821000-qi8ur0jgeuevbie9jc42l5golsee3upn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.esisa.trackerFlutter"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
